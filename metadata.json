@@ -1,0 +1,6 @@
+{
+  "name": "NodeChat P2P",
+  "description": "A decentralized, peer-to-peer chat application using direct device-to-device WebRTC connections.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
